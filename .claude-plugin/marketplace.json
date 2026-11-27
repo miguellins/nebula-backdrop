@@ -1,0 +1,14 @@
+{
+  "name": "nebula-backdrop",
+  "description": "A slow, minimal nebula sky for Claude Desktop",
+  "owner": {
+    "name": "Miguel Lins"
+  },
+  "plugins": [
+    {
+      "name": "nebula-backdrop",
+      "source": "./",
+      "description": "A slow, minimal nebula sky behind the whole Claude Code Desktop window."
+    }
+  ]
+}

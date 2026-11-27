@@ -1,0 +1,8 @@
+{
+  "name": "nebula-backdrop",
+  "version": "0.6.1",
+  "description": "A slow, minimal nebula sky behind the whole Claude Code Desktop window.",
+  "author": {
+    "name": "Miguel Lins"
+  }
+}
